@@ -15,6 +15,7 @@ Light live wallpapers for Windows 11, written in Rust. Not tested on Windows 10.
 - Follows the day: a wallpaper for each part of it, warmer colours in the evening, and real rain or snow on the wallpapers you choose.
 - Saves moods (wallpaper, effects, clock) and brings them back with Ctrl+Alt+Shift+1 to 9.
 - Handles several screens: the same wallpaper, one each, or one across all.
+- Doubles as a screensaver if you turn it on: your wallpaper or your library, with a large clock.
 - Searches in plain words: small typing mistakes and French words are fine.
 - Speaks English and French.
 
@@ -30,7 +31,7 @@ Measured on an i7-13700H with an RTX 4060 Laptop at 1080p, with the window close
 | 1080p video | 0.20% | 134 MB |
 | 4K video resized to the screen | 0.27% | 104 MB |
 
-Drawing stops when a window is maximised or an app is in full screen.
+Drawing stops when a window is maximised, an app is in full screen or the screen is off.
 
 ## What goes over the network
 

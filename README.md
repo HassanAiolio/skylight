@@ -1,0 +1,44 @@
+# Skylight
+
+Light live wallpapers for Windows 11, written in Rust. Not tested on Windows 10.
+
+[Download the latest version](https://github.com/HassanAiolio/skylight/releases/latest). Windows shows a warning on first launch because the installer has no paid certificate.
+
+## What it does
+
+- Plays videos, GIFs and pictures behind the desktop icons.
+- Finds wallpapers online (MotionBGs, LiveWallpapers4Free, Wallhaven, and Pixabay with your own free key) and suggests others like the ones you keep.
+- Opens other sites for you, and adds the videos you download there to your library by itself.
+- Lists the wallpapers that came with Windows and with your PC, ready to set.
+- Adds the video wallpapers you subscribed to on the Steam Workshop, if you own Wallpaper Engine there.
+- Gives a still picture depth: near and far move apart as the mouse moves.
+- Follows the day: a wallpaper for each part of it, warmer colours in the evening, and real rain or snow on the wallpapers you choose.
+- Saves moods (wallpaper, effects, clock) and brings them back with Ctrl+Alt+Shift+1 to 9.
+- Handles several screens: the same wallpaper, one each, or one across all.
+- Searches in plain words: small typing mistakes and French words are fine.
+- Speaks English and French.
+
+Wallpapers are kept in `Videos\Skylight` and `Pictures\Skylight` under their own names. Renaming one in the app renames its file, and a file renamed in Explorer is found again at the next start.
+
+## What it costs
+
+Measured on an i7-13700H with an RTX 4060 Laptop at 1080p, with the window closed.
+
+| On the desktop | CPU (whole PC) | Memory |
+|---|---|---|
+| Still picture with depth, mouse at rest | 0.00% | 66 MB |
+| 1080p video | 0.20% | 134 MB |
+| 4K video resized to the screen | 0.27% | 104 MB |
+
+Drawing stops when a window is maximised or an app is in full screen.
+
+## What goes over the network
+
+- Wallpaper searches and downloads, from the sites above. Your Pixabay key stays on this PC and is only sent to Pixabay.
+- A check for a new version on GitHub every six hours. You can turn it off in Settings.
+- With real weather on, the position of your town rounded to about 10 km, sent to [Open-Meteo](https://open-meteo.com).
+- The first time you use depth, a 26 MB model ([Depth Anything V2 Small](https://huggingface.co/onnx-community/depth-anything-v2-small)). Pictures never leave the PC.
+
+## Credits
+
+Made by El Hassan EL BAHLOUL. See [LICENSE](LICENSE). This page only holds the installers; the source code is private.

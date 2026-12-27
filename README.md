@@ -20,6 +20,7 @@ Light live wallpapers for Windows 11, written in Rust. Not tested on Windows 10.
 - Finds one new wallpaper a day if you ask for it, and removes it the next day unless you keep it.
 - Shows the time and the song that plays on a small pane of glass.
 - Changes wallpaper with the program you use, and can match the lock screen.
+- Can make the Windows 11 taskbar clear, frosted or tinted with the wallpaper's colour.
 - Shortens a video to its best seconds, and saves the whole library in one file.
 - Handles several screens: the same wallpaper, one each, or one across all.
 - Doubles as a screensaver if you turn it on: your wallpaper, your library or the photographs of Windows Spotlight. Click the name of the place to read about it.
@@ -39,6 +40,16 @@ Measured on an i7-13700H with an RTX 4060 Laptop at 1080p, with the window close
 | 4K video resized to the screen | 0.27% | 104 MB |
 
 Drawing stops when a window is maximised, an app is in full screen or the screen is off.
+
+## The taskbar
+
+Off until you choose a look, in Settings or in the menu of the Skylight icon. It needs Windows 11 22H2 or later. Explorer, the part of Windows that draws the taskbar, does not let other programs change it, so Skylight loads a small helper into it. The helper puts the normal look back when you turn the option off or when Skylight ends, even abruptly.
+
+- All screens share one look. A maximised window on the main screen decides.
+- An update of Windows may stop it from working. The taskbar then stays normal.
+- If Explorer ever breaks down while the option is on, Skylight turns it off and tells you.
+- Only one program can do this: close TranslucentTB first.
+- An antivirus may ask about the helper.
 
 ## What goes over the network
 

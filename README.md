@@ -9,13 +9,20 @@ Light live wallpapers for Windows 11, written in Rust. Not tested on Windows 10.
 - Plays videos, GIFs and pictures behind the desktop icons.
 - Finds wallpapers online (MotionBGs, LiveWallpapers4Free, Wallhaven, and Pixabay with your own free key) and suggests others like the ones you keep.
 - Opens other sites for you, and adds the videos you download there to your library by itself.
+- Brings the photographs of Windows Spotlight, with the place, the photographer and a page to read, opened in your own browser.
 - Lists the wallpapers that came with Windows and with your PC, ready to set.
 - Adds the video wallpapers you subscribed to on the Steam Workshop, if you own Wallpaper Engine there.
 - Gives a still picture depth: near and far move apart as the mouse moves.
 - Follows the day: a wallpaper for each part of it, warmer colours in the evening, and real rain or snow on the wallpapers you choose.
 - Saves moods (wallpaper, effects, clock) and brings them back with Ctrl+Alt+Shift+1 to 9.
+- Switches wallpaper from the keyboard: Ctrl+Alt+W opens a strip of your library over the desktop.
+- Sorts your library into collections by itself (anime, nature, winter...); you can correct them or make your own.
+- Finds one new wallpaper a day if you ask for it, and removes it the next day unless you keep it.
+- Shows the time and the song that plays on a small pane of glass.
+- Changes wallpaper with the program you use, and can match the lock screen.
+- Shortens a video to its best seconds, and saves the whole library in one file.
 - Handles several screens: the same wallpaper, one each, or one across all.
-- Doubles as a screensaver if you turn it on: your wallpaper or your library, with a large clock.
+- Doubles as a screensaver if you turn it on: your wallpaper, your library or the photographs of Windows Spotlight. Click the name of the place to read about it.
 - Searches in plain words: small typing mistakes and French words are fine.
 - Speaks English and French.
 
@@ -36,6 +43,8 @@ Drawing stops when a window is maximised, an app is in full screen or the screen
 ## What goes over the network
 
 - Wallpaper searches and downloads, from the sites above. Your Pixabay key stays on this PC and is only sent to Pixabay.
+- The photographs of Windows Spotlight, from Microsoft, only if you open them, choose them for the screensaver or ask for a photograph a day. Skylight sends your language and a country that goes with it (France or the United States), nothing about you.
+- With a wallpaper a day, one search a day on the sites above.
 - A check for a new version on GitHub every six hours. You can turn it off in Settings.
 - With real weather on, the position of your town rounded to about 10 km, sent to [Open-Meteo](https://open-meteo.com).
 - The first time you use depth, a 26 MB model ([Depth Anything V2 Small](https://huggingface.co/onnx-community/depth-anything-v2-small)). Pictures never leave the PC.
